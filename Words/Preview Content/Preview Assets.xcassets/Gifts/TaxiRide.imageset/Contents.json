@@ -1,0 +1,15 @@
+{
+  "images" : [
+    {
+      "filename" : "freepik__a_taxi_cab_with_new_york_city_in_the_backgrou.svg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  },
+  "properties" : {
+    "template-rendering-intent" : "original"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "images" : [
+    {
+      "filename" : "freepik__a_bright_and_cheerful_bouquet_of_flowers.svg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  },
+  "properties" : {
+    "template-rendering-intent" : "original"
+  }
+}

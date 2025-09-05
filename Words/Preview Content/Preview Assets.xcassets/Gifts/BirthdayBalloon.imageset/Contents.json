@@ -1,0 +1,15 @@
+{
+  "images" : [
+    {
+      "filename" : "freepik__a_few_birthday_balloons.svg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  },
+  "properties" : {
+    "template-rendering-intent" : "original"
+  }
+}
